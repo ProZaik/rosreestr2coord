@@ -1,0 +1,200 @@
+nohup: ignoring input
+Запуск цикла: 100 выполнений каждые 600 секунд (10 минут)
+Начало: Wed Apr  1 07:10:32 UTC 2026
+
+=== Запуск #1 из 100 (Wed Apr  1 07:10:32 UTC 2026) ===
+usage: __main__.py [-h] [-c CODE] [-t AREA_TYPE] [-p PATH] [-o OUTPUT]
+                   [-l LIST] [-d] [-D DELAY] [-r] [-T TIMEOUT] [-P] [-v]
+                   [-u PROXY_URL]
+
+Get geojson with coordinates of area by cadastral number (based on
+https://nspd.gov.ru/map)
+
+options:
+  -h, --help            show this help message and exit
+  -c CODE, --code CODE  area cadastral number (default: None)
+  -t AREA_TYPE, --area_type AREA_TYPE
+                        area types: Объекты недвижимости: 1, Кадастровое
+                        деление: 2, Административно-территориальное деление:
+                        4, Зоны и территории: 5, Территориальные зоны: 7,
+                        Комплексы объектов: 15 (default: 1)
+  -p PATH, --path PATH  media path (default: None)
+  -o OUTPUT, --output OUTPUT
+                        output path (default: /workspace/output)
+  -l LIST, --list LIST  path of file with cadastral codes list (default: None)
+  -d, --display         display plot (only for --code mode) (default: False)
+  -D DELAY, --delay DELAY
+                        delay between requests (only for --list mode)
+                        (default: 1)
+  -r, --refresh         do not use cache (default: False)
+  -T TIMEOUT, --timeout TIMEOUT
+                        delay between requests (default: 5)
+  -P, --proxy           use proxies (default: False)
+  -v, --version         show current version (default: False)
+  -u PROXY_URL, --proxy_url PROXY_URL
+                        set proxy URL (default: None)
+Запуск #1 завершен успешно (код: 0)
+Ожидание 600 секунд до следующего запуска...
+
+=== Запуск #2 из 100 (Wed Apr  1 07:20:32 UTC 2026) ===
+usage: __main__.py [-h] [-c CODE] [-t AREA_TYPE] [-p PATH] [-o OUTPUT]
+                   [-l LIST] [-d] [-D DELAY] [-r] [-T TIMEOUT] [-P] [-v]
+                   [-u PROXY_URL]
+
+Get geojson with coordinates of area by cadastral number (based on
+https://nspd.gov.ru/map)
+
+options:
+  -h, --help            show this help message and exit
+  -c CODE, --code CODE  area cadastral number (default: None)
+  -t AREA_TYPE, --area_type AREA_TYPE
+                        area types: Объекты недвижимости: 1, Кадастровое
+                        деление: 2, Административно-территориальное деление:
+                        4, Зоны и территории: 5, Территориальные зоны: 7,
+                        Комплексы объектов: 15 (default: 1)
+  -p PATH, --path PATH  media path (default: None)
+  -o OUTPUT, --output OUTPUT
+                        output path (default: /workspace/output)
+  -l LIST, --list LIST  path of file with cadastral codes list (default: None)
+  -d, --display         display plot (only for --code mode) (default: False)
+  -D DELAY, --delay DELAY
+                        delay between requests (only for --list mode)
+                        (default: 1)
+  -r, --refresh         do not use cache (default: False)
+  -T TIMEOUT, --timeout TIMEOUT
+                        delay between requests (default: 5)
+  -P, --proxy           use proxies (default: False)
+  -v, --version         show current version (default: False)
+  -u PROXY_URL, --proxy_url PROXY_URL
+                        set proxy URL (default: None)
+Запуск #2 завершен успешно (код: 0)
+Ожидание 600 секунд до следующего запуска...
+
+=== Запуск #3 из 100 (Wed Apr  1 07:30:32 UTC 2026) ===
+usage: __main__.py [-h] [-c CODE] [-t AREA_TYPE] [-p PATH] [-o OUTPUT]
+                   [-l LIST] [-d] [-D DELAY] [-r] [-T TIMEOUT] [-P] [-v]
+                   [-u PROXY_URL]
+
+Get geojson with coordinates of area by cadastral number (based on
+https://nspd.gov.ru/map)
+
+options:
+  -h, --help            show this help message and exit
+  -c CODE, --code CODE  area cadastral number (default: None)
+  -t AREA_TYPE, --area_type AREA_TYPE
+                        area types: Объекты недвижимости: 1, Кадастровое
+                        деление: 2, Административно-территориальное деление:
+                        4, Зоны и территории: 5, Территориальные зоны: 7,
+                        Комплексы объектов: 15 (default: 1)
+  -p PATH, --path PATH  media path (default: None)
+  -o OUTPUT, --output OUTPUT
+                        output path (default: /workspace/output)
+  -l LIST, --list LIST  path of file with cadastral codes list (default: None)
+  -d, --display         display plot (only for --code mode) (default: False)
+  -D DELAY, --delay DELAY
+                        delay between requests (only for --list mode)
+                        (default: 1)
+  -r, --refresh         do not use cache (default: False)
+  -T TIMEOUT, --timeout TIMEOUT
+                        delay between requests (default: 5)
+  -P, --proxy           use proxies (default: False)
+  -v, --version         show current version (default: False)
+  -u PROXY_URL, --proxy_url PROXY_URL
+                        set proxy URL (default: None)
+Запуск #3 завершен успешно (код: 0)
+Ожидание 600 секунд до следующего запуска...
+
+=== Запуск #4 из 100 (Wed Apr  1 07:40:33 UTC 2026) ===
+usage: __main__.py [-h] [-c CODE] [-t AREA_TYPE] [-p PATH] [-o OUTPUT]
+                   [-l LIST] [-d] [-D DELAY] [-r] [-T TIMEOUT] [-P] [-v]
+                   [-u PROXY_URL]
+
+Get geojson with coordinates of area by cadastral number (based on
+https://nspd.gov.ru/map)
+
+options:
+  -h, --help            show this help message and exit
+  -c CODE, --code CODE  area cadastral number (default: None)
+  -t AREA_TYPE, --area_type AREA_TYPE
+                        area types: Объекты недвижимости: 1, Кадастровое
+                        деление: 2, Административно-территориальное деление:
+                        4, Зоны и территории: 5, Территориальные зоны: 7,
+                        Комплексы объектов: 15 (default: 1)
+  -p PATH, --path PATH  media path (default: None)
+  -o OUTPUT, --output OUTPUT
+                        output path (default: /workspace/output)
+  -l LIST, --list LIST  path of file with cadastral codes list (default: None)
+  -d, --display         display plot (only for --code mode) (default: False)
+  -D DELAY, --delay DELAY
+                        delay between requests (only for --list mode)
+                        (default: 1)
+  -r, --refresh         do not use cache (default: False)
+  -T TIMEOUT, --timeout TIMEOUT
+                        delay between requests (default: 5)
+  -P, --proxy           use proxies (default: False)
+  -v, --version         show current version (default: False)
+  -u PROXY_URL, --proxy_url PROXY_URL
+                        set proxy URL (default: None)
+Запуск #4 завершен успешно (код: 0)
+Ожидание 600 секунд до следующего запуска...
+ROXY_URL]
+
+Get geojson with coordinates of area by cadastral number (based on
+https://nspd.gov.ru/map)
+
+options:
+  -h, --help            show this help message and exit
+  -c CODE, --code CODE  area cadastral number (default: None)
+  -t AREA_TYPE, --area_type AREA_TYPE
+                        area types: Объекты недвижимости: 1, Кадастровое
+                        деление: 2, Административно-территориальное деление:
+                        4, Зоны и территории: 5, Территориальные зоны: 7,
+                        Комплексы объектов: 15 (default: 1)
+  -p PATH, --path PATH  media path (default: None)
+  -o OUTPUT, --output OUTPUT
+                        output path (default: /workspace/output)
+  -l LIST, --list LIST  path of file with cadastral codes list (default: None)
+  -d, --display         display plot (only for --code mode) (default: False)
+  -D DELAY, --delay DELAY
+                        delay between requests (only for --list mode)
+                        (default: 1)
+  -r, --refresh         do not use cache (default: False)
+  -T TIMEOUT, --timeout TIMEOUT
+                        delay between requests (default: 5)
+  -P, --proxy           use proxies (default: False)
+  -v, --version         show current version (default: False)
+  -u PROXY_URL, --proxy_url PROXY_URL
+                        set proxy URL (default: None)
+Код завершения: 0
+=== Запуск 3 из 100: Wed Apr  1 07:39:26 UTC 2026 ===
+usage: __main__.py [-h] [-c CODE] [-t AREA_TYPE] [-p PATH] [-o OUTPUT]
+                   [-l LIST] [-d] [-D DELAY] [-r] [-T TIMEOUT] [-P] [-v]
+                   [-u PROXY_URL]
+
+Get geojson with coordinates of area by cadastral number (based on
+https://nspd.gov.ru/map)
+
+options:
+  -h, --help            show this help message and exit
+  -c CODE, --code CODE  area cadastral number (default: None)
+  -t AREA_TYPE, --area_type AREA_TYPE
+                        area types: Объекты недвижимости: 1, Кадастровое
+                        деление: 2, Административно-территориальное деление:
+                        4, Зоны и территории: 5, Территориальные зоны: 7,
+                        Комплексы объектов: 15 (default: 1)
+  -p PATH, --path PATH  media path (default: None)
+  -o OUTPUT, --output OUTPUT
+                        output path (default: /workspace/output)
+  -l LIST, --list LIST  path of file with cadastral codes list (default: None)
+  -d, --display         display plot (only for --code mode) (default: False)
+  -D DELAY, --delay DELAY
+                        delay between requests (only for --list mode)
+                        (default: 1)
+  -r, --refresh         do not use cache (default: False)
+  -T TIMEOUT, --timeout TIMEOUT
+                        delay between requests (default: 5)
+  -P, --proxy           use proxies (default: False)
+  -v, --version         show current version (default: False)
+  -u PROXY_URL, --proxy_url PROXY_URL
+                        set proxy URL (default: None)
+Код завершения: 0
